@@ -5,7 +5,7 @@ business logic, API testing, and proving impact before I write anything up. I
 care about the fix too: findings should be reproducible and useful to the
 engineers who receive them.
 
-I'm BSCP-certified. Bug bounty work has earned me €25K+ across 41+ rewarded
+I'm BSCP-certified. Bug bounty work has earned me €35K+ across 50+ rewarded
 vulnerabilities. I finished in YesWeHack's Top 10 in Q2 2026.
 
 Outside bug hunting, I spend time on threat modeling, hardening, vulnerability
