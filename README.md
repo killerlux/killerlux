@@ -1,28 +1,23 @@
-# Aymen Kouskoussi
+# Nessrine El Euch
 
 I break web apps and APIs for a living. Most of my work is access control,
 business logic, API testing, and proving impact before I write anything up. I
 care about the fix too: findings should be reproducible and useful to the
 engineers who receive them.
 
-I'm BSCP-certified. Bug bounty work has earned me €35K+ across 50+ rewarded
+I'm BSCP-certified. Bug bounty work has earned me €40+ across 50+ rewarded
 vulnerabilities. I finished in YesWeHack's Top 10 in Q2 2026.
 
 Outside bug hunting, I spend time on threat modeling, hardening, vulnerability
 management, IAM/RBAC, and small tools that automate boring work.
 
 [YesWeHack](https://yeswehack.com/hunters/killerlux) ·
-[LinkedIn](https://www.linkedin.com/in/aymen-kouskoussi/) ·
-[Email](mailto:aymenkouskoussi@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nessrine-el-euch-611a94235/) ·
+[Email](mailto:nessrine.eleuch@gmail.com)
 
 ## Published vulnerability credits
 
-Stormshield publicly credits me as Aymen Kouskoussi (`killerlux`) in these advisories:
-
-- [CVE-2026-111088](https://advisories.stormshield.eu/2026-030/)
-- [CVE-2026-113810](https://advisories.stormshield.eu/2026-027/)
-- [CVE-2026-113808](https://advisories.stormshield.eu/2026-026/)
-
+Stormshield publicly credits me as Nessrine El Euch (`killerlux`) in  advisories.
 ## Projects
 
 | Repository | Notes |
