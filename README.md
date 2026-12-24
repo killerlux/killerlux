@@ -17,7 +17,12 @@ management, IAM/RBAC, and small tools that automate boring work.
 
 ## Published vulnerability credits
 
-Stormshield publicly credits me as Nessrine El Euch (`killerlux`) in  advisories.
+Stormshield publicly credits me as Aymen Kouskoussi (`killerlux`) in these advisories:
+
+- [CVE-2026-111088](https://advisories.stormshield.eu/2026-030/)
+- [CVE-2026-113810](https://advisories.stormshield.eu/2026-027/)
+- [CVE-2026-113808](https://advisories.stormshield.eu/2026-026/)
+
 ## Projects
 
 | Repository | Notes |
