@@ -1,4 +1,4 @@
-# Nessrine El Euch
+# Aymen Kouskoussi
 
 I break web apps and APIs for a living. Most of my work is access control,
 business logic, API testing, and proving impact before I write anything up. I
@@ -12,8 +12,8 @@ Outside bug hunting, I spend time on threat modeling, hardening, vulnerability
 management, IAM/RBAC, and small tools that automate boring work.
 
 [YesWeHack](https://yeswehack.com/hunters/killerlux) ·
-[LinkedIn](https://www.linkedin.com/in/nessrine-el-euch-611a94235/) ·
-[Email](mailto:nessrine.eleuch@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aymen-kouskoussi/) ·
+[Email](mailto:aymenkouskoussi@gmail.com)
 
 ## Published vulnerability credits
 
